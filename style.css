@@ -2,12 +2,19 @@
     margin: 0;
     padding: 0;
 }
+#heading{
+    font-family: 'Gill Sans';
+    color: aqua;
+    font-weight: 500;
+    margin-top : 20px;
+}
 
 body{
     background-color: #548687;
     text-align: center;
 }
 .container{
+    margin-top : 10px;
     height: 70vh;
      display: flex;
     justify-content: center;
