@@ -29,16 +29,15 @@ boxes.forEach((box) => {
             box.style.color = "black";
             turnO = false;
             count++;
-             console.log(count);
+
         }
         else {
             box.innerText = "X";
             turnO = true;
             count++;
-           box.style.color = "#b0413e";
-           console.log(count);
+            box.style.color = "#b0413e";
         }
-       
+
         box.disabled = true;
         checkwinner();
 
@@ -77,9 +76,9 @@ checkwinner = () => {
 
                 showwinner(pos1);
             }
-            else if(count === 9){
-              win.innerText = "ohh no game is draw";
-              mssg.classList.remove("hide");
+            else if (count === 9) {
+                win.innerText = "ohh no game is draw";
+                mssg.classList.remove("hide");
             }
         }
     }
